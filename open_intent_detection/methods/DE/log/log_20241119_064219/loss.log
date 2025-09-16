@@ -1,0 +1,4 @@
+Step:0	{"loss": {"ce_loss": 18.051672399044037}, "step": 0}
+Step:1	{"loss": {"ce_loss": 17.82520790894826}, "step": 1}
+Step:2	{"loss": {"ce_loss": 17.326230605443318}, "step": 2}
+Step:3	{"loss": {"ce_loss": 15.401067594687143}, "step": 3}

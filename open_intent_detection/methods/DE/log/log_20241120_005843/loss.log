@@ -1,0 +1,14 @@
+Step:0	{"loss": {"ce_loss": 30.01704727763861}, "step": 0}
+Step:1	{"loss": {"ce_loss": 29.6493274393216}, "step": 1}
+Step:2	{"loss": {"ce_loss": 27.397100233695877}, "step": 2}
+Step:3	{"loss": {"ce_loss": 21.40605039327917}, "step": 3}
+Step:4	{"loss": {"ce_loss": 15.881254061846667}, "step": 4}
+Step:5	{"loss": {"ce_loss": 12.732150893815806}, "step": 5}
+Step:6	{"loss": {"ce_loss": 10.590535432520047}, "step": 6}
+Step:7	{"loss": {"ce_loss": 8.688319520211556}, "step": 7}
+Step:8	{"loss": {"ce_loss": 6.969696970053122}, "step": 8}
+Step:9	{"loss": {"ce_loss": 5.726984954216111}, "step": 9}
+Step:10	{"loss": {"ce_loss": 4.715261308240219}, "step": 10}
+Step:11	{"loss": {"ce_loss": 3.807825932200526}, "step": 11}
+Step:12	{"loss": {"ce_loss": 3.1383323287460168}, "step": 12}
+Step:13	{"loss": {"ce_loss": 2.6748173933633614}, "step": 13}
